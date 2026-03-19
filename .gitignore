@@ -1,0 +1,24 @@
+# Виртуальные окружения
+.venv/
+venv/
+env/
+ENV/
+
+# Папки с данными
+df/
+data/
+
+# Тяжелые файлы
+*.pth
+*.pt
+*.pkl
+*.h5
+*.csv
+*.zip
+*.tar
+*.gz
+
+# Системные файлы
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
